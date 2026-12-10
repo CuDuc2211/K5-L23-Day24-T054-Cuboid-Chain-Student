@@ -1,0 +1,5 @@
+lat,frames,T,K1,K2
+L1,s01f05 s02f08 s03f10 s04f12 s05f06 s01f35,Duc,Hoa,Van
+L2,s02f20 s03f22 s04f24 s05f18 s01f45 s02f50,Van,Giang,Hoa
+L3,s03f34 s04f36 s05f30 s01f15 s02f32 s03f48,Hoa,Duc,Giang
+L4,s04f48 s05f42 s01f25 s02f40 s03f56 s04f06,Giang,Van,Duc

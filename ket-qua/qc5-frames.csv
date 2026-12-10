@@ -1,0 +1,9 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f35,F-L1-1,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (8 hop <=30m, 11 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L1,s04f12,F-L1-2,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (7 hop <=30m, 14 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L2,s02f50,F-L2-1,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (3 hop <=30m, 5 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L2,s03f22,F-L2-2,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (8 hop <=30m, 11 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L3,s03f34,F-L3-1,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (3 hop <=30m, 4 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L3,s01f15,F-L3-2,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (4 hop <=30m, 7 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L4,s02f40,F-L4-1,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (5 hop <=30m, 9 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat
+L4,s03f56,F-L4-2,da_quet_khong_phat_hien_E5,,,,,R-T054-01,"Da quet toan khung <=50m (7 hop <=30m, 9 hop <=50m; 0 co checks.py)",Giang,Duc,seed=24054; can doi chieu bo sung bang mat tren camera neu co ca che khuat

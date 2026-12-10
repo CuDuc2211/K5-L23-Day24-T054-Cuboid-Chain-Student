@@ -1,0 +1,75 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f05,4001,Car,Duc,Van,2,E7,chinh,co,T,"Can lai tam hop theo cum 72 diem (du=-0.65m, dv=+0.10m)"
+1,L1,s01f05,4006,Bus,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:3.81->10.05m; w:1.96->2.55m; h:2.04->3.05m
+1,L1,s01f05,4333,Bus,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:6.28->10.05m; h:2.46->3.05m
+1,L1,s01f35,4016,Truck,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu -0.54m > 0.35m)
+1,L1,s01f35,4336,Cyclist,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.37m > 0.35m)
+1,L1,s02f08,4023,Car,Duc,Van,2,E7,chinh,co,T,"Can lai tam hop theo cum 211 diem (du=+0.80m, dv=+0.01m)"
+1,L1,s02f08,4029,Car,Duc,Van,2,E7,chinh,co,T,"Can lai tam hop theo cum 83 diem (du=+0.72m, dv=-0.01m)"
+1,L1,s03f10,4044,Car,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.53m > 0.35m)
+1,L1,s03f10,4348,Car,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu -0.70m > 0.35m)
+1,L1,s03f10,4349,Car,Duc,Van,2,E7,chinh,co,T,"Can lai tam hop theo cum 51 diem (du=-0.80m, dv=-0.00m)"
+1,L1,s03f10,4350,Car,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: w:2.59->2.05m
+1,L1,s03f10,4351,Pedestrian,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.61m > 0.35m)
+1,L1,s03f10,4352,Pedestrian,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.38m > 0.35m)
+1,L1,s03f10,4353,Cyclist,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: h:1.14->1.45m
+1,L1,s03f10,4354,Cyclist,Duc,Van,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.42m > 0.35m)
+1,L1,s03f10,4355,Cyclist,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:1.19->1.65m
+1,L1,s05f06,4364,Truck,Duc,Van,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: w:3.42->2.55m
+1,L1,s02f08,4034,Car,Duc,Hoa,3,E2,chinh,co,PL,"K1 bo sot day lech +0.30m (>0.30m), K2 ha sat mat duong"
+1,L1,s02f08,4035,Car,Duc,Hoa,3,E7,chinh,co,T,"K1 bo sot lech tam (du=-0.44m, dv=-0.04m, 24 diem), K2 dich tam"
+1,L1,s02f08,4037,Car,Duc,Hoa,3,E2,chinh,co,T,"K1 bo sot day lech -0.32m (>0.30m), K2 ha sat mat duong"
+1,L1,s03f10,4039,Car,Duc,Hoa,3,E7,chinh,co,T,"K1 bo sot lech tam (du=-0.48m, dv=+0.02m, 1479 diem), K2 dich tam"
+1,L1,s04f12,4053,Car,Duc,Hoa,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.47m, dv=-0.03m, 110 diem), K2 dich tam"
+1,L2,s01f45,1245,Car,Van,Hoa,2,E1,chinh,co,PL,Xoay yaw khop truc PCA cum diem (lech cu 32.7 do > 30 do)
+1,L2,s02f20,1252,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 736 diem (du=-0.58m, dv=+0.02m)"
+1,L2,s02f20,1260,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 437 diem (du=+0.67m, dv=-0.01m)"
+1,L2,s02f20,1261,Car,Van,Hoa,2,E7,chinh,co,T,"Can lai tam hop theo cum 29 diem (du=-0.69m, dv=+0.11m)"
+1,L2,s02f20,1262,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 19 diem (du=+0.62m, dv=+0.00m)"
+1,L2,s02f20,1263,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 128 diem (du=-0.64m, dv=+0.08m)"
+1,L2,s02f50,1269,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 248 diem (du=+0.58m, dv=+0.02m)"
+1,L2,s03f22,1278,Car,Van,Hoa,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu -0.42m > 0.35m)
+1,L2,s04f24,1307,Car,Van,Hoa,2,E7,chinh,co,T,"Can lai tam hop theo cum 64 diem (du=-0.60m, dv=+0.07m)"
+1,L2,s04f24,1314,Car,Van,Hoa,2,E7,chinh,co,PL,"Can lai tam hop theo cum 121 diem (du=-0.65m, dv=+0.02m)"
+1,L2,s05f18,1326,Car,Van,Hoa,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu -0.46m > 0.35m)
+1,L2,s03f22,1281,Car,Van,Giang,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.44m, dv=-0.01m, 198 diem), K2 dich tam"
+1,L2,s03f22,1285,Car,Van,Giang,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=+0.38m, dv=+0.04m, 28 diem), K2 dich tam"
+1,L2,s04f24,1305,Car,Van,Giang,3,E7,chinh,co,T,"K1 bo sot lech tam (du=-0.45m, dv=-0.01m, 166 diem), K2 dich tam"
+1,L3,s01f15,4827,Car,Hoa,Giang,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu -0.35m > 0.35m)
+1,L3,s01f15,4829,Car,Hoa,Giang,2,E7,chinh,co,T,"Can lai tam hop theo cum 43 diem (du=+0.62m, dv=-0.00m)"
+1,L3,s02f32,4833,Car,Hoa,Giang,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.46m > 0.35m)
+1,L3,s02f32,4840,Car,Hoa,Giang,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.42m > 0.35m)
+1,L3,s02f32,4840,Car,Hoa,Giang,2,E7,chinh,co,PL,"Can lai tam hop theo cum 107 diem (du=+0.71m, dv=+0.01m)"
+1,L3,s03f34,4898,Pedestrian,Hoa,Giang,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:1.05->0.85m
+1,L3,s03f48,4852,Car,Hoa,Giang,2,E7,chinh,co,PL,"Can lai tam hop theo cum 1046 diem (du=-0.58m, dv=+0.01m)"
+1,L3,s03f48,4853,Car,Hoa,Giang,2,E7,chinh,co,PL,"Can lai tam hop theo cum 293 diem (du=+0.71m, dv=-0.01m)"
+1,L3,s04f36,4901,Car,Hoa,Giang,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:7.94->5.25m; w:2.70->2.05m; h:3.71->2.05m
+1,L3,s02f32,4831,Car,Hoa,Duc,3,E2,chinh,co,PL,"K1 bo sot day lech +0.30m (>0.30m), K2 ha sat mat duong"
+1,L3,s04f36,4868,Car,Hoa,Duc,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.48m, dv=+0.00m, 144 diem), K2 dich tam"
+1,L3,s05f30,4884,Car,Hoa,Duc,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.48m, dv=+0.01m, 78 diem), K2 dich tam"
+1,L4,s01f25,3710,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.42m > 0.35m)
+1,L4,s01f25,3716,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.60m > 0.35m)
+1,L4,s01f25,3719,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.45m > 0.35m)
+1,L4,s01f25,3720,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.58m > 0.35m)
+1,L4,s01f25,3787,Cyclist,Giang,Duc,2,E2,chinh,co,T,Ha/nang nguyen khung sat mat duong (lech cu +0.41m > 0.35m)
+1,L4,s01f25,3790,Cyclist,Giang,Duc,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:0.95->1.65m
+1,L4,s02f40,3724,Car,Giang,Duc,2,E7,chinh,co,PL,"Can lai tam hop theo cum 180 diem (du=+0.90m, dv=-0.01m)"
+1,L4,s02f40,3725,Car,Giang,Duc,2,E7,chinh,co,PL,"Can lai tam hop theo cum 134 diem (du=+0.51m, dv=+0.01m)"
+1,L4,s02f40,3728,Car,Giang,Duc,2,E7,chinh,co,PL,"Can lai tam hop theo cum 46 diem (du=-0.58m, dv=+0.02m)"
+1,L4,s02f40,3788,Cyclist,Giang,Duc,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: l:1.23->1.65m; h:1.07->1.45m
+1,L4,s02f40,3789,Car,Giang,Duc,2,E7,chinh,co,T,"Can lai tam hop theo cum 98 diem (du=+0.93m, dv=+0.01m)"
+1,L4,s03f56,3736,Car,Giang,Duc,2,E7,chinh,co,PL,"Can lai tam hop theo cum 76 diem (du=-0.51m, dv=+0.01m)"
+1,L4,s03f56,3738,Car,Giang,Duc,2,E6,chinh,co,PL,"Xoa hop ma sat mat dat (39 diem, max_z-ground=0.00m)"
+1,L4,s03f56,3794,Cyclist,Giang,Duc,2,E3,chinh,co,T,Chinh kich thuoc theo Bang 4.3: w:0.42->0.55m; h:1.08->1.45m
+1,L4,s04f48,3770,Car,Giang,Duc,2,E1,chinh,co,PL,Xoay yaw khop truc PCA cum diem (lech cu 36.9 do > 30 do)
+1,L4,s05f42,3777,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.67m > 0.35m)
+1,L4,s05f42,3780,Car,Giang,Duc,2,E2,chinh,co,PL,Ha/nang nguyen khung sat mat duong (lech cu +0.36m > 0.35m)
+1,L4,s01f25,3709,Car,Giang,Van,3,E8,nhe,co,PL,"Vat chi lo 68% chieu dai do che khuat, K2 bat occluded=1"
+1,L4,s01f25,3786,Bus,Giang,Van,3,E2,chinh,co,T,"K1 bo sot day lech +0.32m (>0.30m), K2 ha sat mat duong"
+1,L4,s02f40,3726,Car,Giang,Van,3,E2,chinh,co,T,"K1 bo sot day lech +0.34m (>0.30m), K2 ha sat mat duong"
+1,L4,s03f56,3735,Car,Giang,Van,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.44m, dv=+0.04m, 954 diem), K2 dich tam"
+1,L4,s03f56,3792,Bus,Giang,Van,3,E7,chinh,co,T,"K1 bo sot lech tam (du=+0.40m, dv=+0.00m, 590 diem), K2 dich tam"
+1,L4,s04f06,3751,Car,Giang,Van,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.43m, dv=-0.03m, 45 diem), K2 dich tam"
+1,L4,s04f06,3752,Car,Giang,Van,3,E2,chinh,co,PL,"K1 bo sot day lech +0.32m (>0.30m), K2 ha sat mat duong"
+1,L4,s04f06,3757,Car,Giang,Van,3,E2,chinh,co,PL,"K1 bo sot day lech +0.34m (>0.30m), K2 ha sat mat duong"
+1,L4,s04f48,3767,Car,Giang,Van,3,E7,chinh,co,PL,"K1 bo sot lech tam (du=-0.37m, dv=+0.02m, 60 diem), K2 dich tam"

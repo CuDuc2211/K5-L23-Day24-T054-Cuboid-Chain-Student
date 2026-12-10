@@ -1,0 +1,46 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "Duc",
+      "ma_loi": "E2",
+      "so_loi": 6
+    },
+    {
+      "tac_gia": "Giang",
+      "ma_loi": "E2",
+      "so_loi": 11
+    },
+    {
+      "tac_gia": "Hoa",
+      "ma_loi": "E2",
+      "so_loi": 6
+    },
+    {
+      "tac_gia": "Van",
+      "ma_loi": "E2",
+      "so_loi": 6
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "Duc",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Giang",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Hoa",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Van",
+      "ma_loi": "E2",
+      "so_loi": 1
+    }
+  ]
+}

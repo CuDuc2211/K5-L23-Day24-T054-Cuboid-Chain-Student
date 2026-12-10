@@ -1,0 +1,30 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f05,4003,Cyclist,Duc,Hoa,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu -0.20m),khong
+2,L1,s01f05,4010,Car,Duc,Hoa,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.24m),khong
+2,L1,s01f35,4334,Cyclist,Duc,Hoa,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.20m),khong
+2,L1,s02f08,4341,Car,Duc,Hoa,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu -0.22m),khong
+2,L1,s02f08,4346,Pedestrian,Duc,Hoa,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L1,s02f08,4033,Car,Duc,Van,3,E2,nhe,co,T,K2 tinh chinh day cham nen chuan Gold (lech -0.16m),khong
+2,L2,s01f45,1239,Car,Van,Giang,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.23m),khong
+2,L2,s02f20,1253,Car,Van,Giang,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.20m),khong
+2,L2,s02f20,1257,Car,Van,Giang,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L2,s02f20,1259,Car,Van,Giang,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.24m),khong
+2,L2,s05f18,1321,Car,Van,Giang,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.24m),khong
+2,L2,s01f45,1233,Car,Van,Hoa,3,E2,nhe,co,T,K2 tinh chinh day cham nen chuan Gold (lech +0.17m),khong
+2,L3,s03f48,4858,Car,Hoa,Duc,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L3,s03f48,4900,Cyclist,Hoa,Duc,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.20m),khong
+2,L3,s04f36,4866,Car,Hoa,Duc,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.20m),khong
+2,L3,s05f30,4880,Car,Hoa,Duc,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.23m),khong
+2,L3,s05f30,4885,Car,Hoa,Duc,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L3,s01f15,4829,Car,Hoa,Giang,3,E2,nhe,co,T,K2 tinh chinh day cham nen chuan Gold (lech +0.20m),khong
+2,L4,s01f25,3712,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu -0.21m),khong
+2,L4,s01f25,3715,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L4,s01f25,3791,Cyclist,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.24m),khong
+2,L4,s02f40,3722,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.22m),khong
+2,L4,s02f40,3723,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.20m),khong
+2,L4,s02f40,3725,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.23m),khong
+2,L4,s02f40,3789,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.22m),khong
+2,L4,s04f06,3744,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.22m),khong
+2,L4,s04f06,3756,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.21m),khong
+2,L4,s04f48,3762,Car,Giang,Van,2,E2,chinh,co,T,Siet day theo DX-01 <=0.20m (lech cu +0.22m),khong
+2,L4,s01f25,3709,Car,Giang,Duc,3,E2,nhe,co,T,K2 tinh chinh day cham nen chuan Gold (lech +0.19m),khong
